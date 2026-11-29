@@ -21,6 +21,7 @@ export const company = {
   locality: "Lagos",
   email: "hello@cloopuniverse.com",
   whatsapp: "https://wa.me/2348122204698",
+  linkedin: "https://www.linkedin.com/company/cloopuniverse",
   founder: {
     name: "Ayang Costly Okon",
     role: "Founder & Managing Director",

@@ -10,6 +10,8 @@ export const company = {
   shortName: "CLOOP",
   tagline: "Technology that closes the loop.",
   rcNumber: "9771867",
+  /** CLOOP started trading in 2025, before it was incorporated. */
+  founded: "2025",
   incorporated: "13 August 2026",
   companyType: "Private Company Limited by Shares",
   status: "Active",

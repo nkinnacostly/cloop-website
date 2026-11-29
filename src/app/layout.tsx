@@ -65,9 +65,10 @@ const organisationSchema = {
   alternateName: company.name,
   url: siteUrl,
   email: company.email,
-  foundingDate: "2026-08-13",
+  foundingDate: company.founded,
   identifier: `RC ${company.rcNumber}`,
   founder: { "@type": "Person", name: company.founder.name },
+  sameAs: [company.linkedin],
   address: {
     "@type": "PostalAddress",
     addressLocality: company.locality,

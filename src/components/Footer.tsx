@@ -51,6 +51,14 @@ export function Footer() {
               >
                 WhatsApp
               </a>
+              <a
+                href={company.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-cream-200/15 px-4 py-2 text-xs text-cream-100/75 transition-colors hover:border-ember-400/50 hover:text-cream-50"
+              >
+                LinkedIn
+              </a>
             </div>
           </div>
 

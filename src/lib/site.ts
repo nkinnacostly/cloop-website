@@ -389,3 +389,6 @@ export const industries = [
 ] as const;
 
 export const siteUrl = "https://cloopuniverse.com";
+
+/** GA4 web stream "CLOOP website" in the CLOOP UNIVERSE TECH account. */
+export const gaMeasurementId = "G-XKHXVWP6GP";

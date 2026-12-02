@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
+import { CookieChoicesButton } from "./CookieChoicesButton";
 import { company, services } from "@/lib/site";
 
 const columns = [
@@ -94,6 +95,10 @@ export function Footer() {
               &middot;
             </span>
             <span>{company.location}</span>
+            <span className="hidden sm:inline" aria-hidden="true">
+              &middot;
+            </span>
+            <CookieChoicesButton />
           </p>
         </div>
       </div>

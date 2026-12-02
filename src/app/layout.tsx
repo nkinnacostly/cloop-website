@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter } from "next/font/google";
-import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { Analytics } from "@/components/Analytics";
 import { company, gaMeasurementId, siteUrl } from "@/lib/site";
 
 const display = Instrument_Serif({
@@ -102,6 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        <Analytics measurementId={gaMeasurementId} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -109,7 +110,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
       </body>
-      <GoogleAnalytics gaId={gaMeasurementId} />
     </html>
   );
 }

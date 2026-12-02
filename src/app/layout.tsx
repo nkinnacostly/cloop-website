@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
-import { company, siteUrl } from "@/lib/site";
+import { company, gaMeasurementId, siteUrl } from "@/lib/site";
 
 const display = Instrument_Serif({
   variable: "--font-display",
@@ -108,6 +109,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
       </body>
+      <GoogleAnalytics gaId={gaMeasurementId} />
     </html>
   );
 }

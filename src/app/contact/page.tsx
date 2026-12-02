@@ -21,14 +21,14 @@ const channels = [
     label: "WhatsApp",
     value: "Message us",
     href: company.whatsapp,
-    note: "Quick questions and voice notes, Mon–Fri 9am–6pm WAT",
+    note: "Quick questions and voice notes, Monday to Friday, 9am to 6pm WAT",
   },
 ];
 
 const faqs = [
   {
     q: "How quickly can you start?",
-    a: "Discovery usually begins within a week of a signed scope. Smaller pieces of work — a website, an automation, an audit — can often start sooner.",
+    a: "Discovery usually begins within a week of a signed scope. Smaller pieces of work, such as a website, an automation or an audit, can often start sooner.",
   },
   {
     q: "Do you work with clients outside Lagos?",

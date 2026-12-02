@@ -6,7 +6,7 @@ import { company, services, process } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Software development, web and mobile apps, ICT consultancy, cloud and managed IT, digital marketing, design, data automation, AI and procurement — the ten service lines of CLOOP UNIVERSE TECH LTD.",
+    "Software development, web and mobile apps, ICT consultancy, cloud and managed IT, digital marketing, design, data automation, AI and procurement: the ten service lines of CLOOP UNIVERSE TECH LTD.",
 };
 
 export default function ServicesPage() {
@@ -26,7 +26,7 @@ export default function ServicesPage() {
             </h1>
             <p className="mt-7 max-w-xl text-pretty leading-relaxed text-cream-100/65">
               These are the ten objects {company.legalName} is registered to
-              carry out — and the ten things we actually do. Every engagement
+              carry out, and the ten things we actually do. Every engagement
               starts with a written scope and a fixed price for the first
               phase.
             </p>

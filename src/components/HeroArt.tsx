@@ -1,5 +1,5 @@
 /**
- * Abstract hero illustration: a system of orbits closing on a single core —
+ * Abstract hero illustration: a system of orbits closing on a single core:
  * the "universe" and the "loop" in the company name, rendered as one figure.
  * Pure SVG so it stays crisp at any size and costs no network request.
  */
@@ -74,7 +74,7 @@ export function HeroArt({ className = "" }: { className?: string }) {
         ))}
       </g>
 
-      {/* Orbits — three planes, slowly counter-rotating */}
+      {/* Orbits: three planes, slowly counter-rotating */}
       <g className="animate-spin-slow" style={{ transformOrigin: "280px 256px" }}>
         <ellipse
           cx="280"

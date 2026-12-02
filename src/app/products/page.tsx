@@ -12,7 +12,7 @@ import { company, products } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "MamaLine, MyDomainsHub, MyEstateAccess, Get Any Number and Paidly — the products CLOOP UNIVERSE TECH LTD has built and runs.",
+    "MamaLine, MyDomainsHub, MyEstateAccess, Get Any Number and Paidly: the products CLOOP UNIVERSE TECH LTD has built and runs.",
 };
 
 export default function ProductsPage() {
@@ -32,7 +32,7 @@ export default function ProductsPage() {
             </h1>
             <p className="mt-7 max-w-xl text-pretty leading-relaxed text-cream-100/65">
               {company.legalName} does not only build software to order. We
-              design, launch and operate our own products — which means we carry
+              design, launch and operate our own products, which means we carry
               the support load, the uptime and the cost of every decision we
               make. It is the fastest way to stay honest about what software
               really takes. Between them they serve businesses, gated estates,
@@ -173,8 +173,8 @@ export default function ProductsPage() {
           </h2>
           <p className="mt-5 max-w-xl text-pretty leading-relaxed text-ink-800/70">
             Everything above was designed, built, deployed and is maintained
-            in-house. If you have a product idea — or an existing one that has
-            stalled — that is the team you would be hiring.
+            in-house. If you have a product idea, or an existing one that has
+            stalled, that is the team you would be hiring.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <ButtonLink href="/contact" variant="ember">

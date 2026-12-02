@@ -117,11 +117,11 @@ export const products: Product[] = [
     category: "Proptech & security",
     tagline: "Visitors get in with a code, not a phone call.",
     blurb:
-      "At most estate gates, the visitor waits outside while the guard rings the house and hopes someone picks up. MyEstateAccess replaces that call with a single-use code the resident sends ahead: they tap once and forward it however they already talk to their visitor, the guard types it in and gets a clear admit-or-refuse with the house name, and the code is spent the moment it is accepted. It also keeps working when the network does not — the guard's phone holds a local copy of the estate's live codes, so a signal outage never becomes a gate outage.",
+      "At most estate gates, the visitor waits outside while the guard rings the house and hopes someone picks up. MyEstateAccess replaces that call with a single-use code the resident sends ahead: they tap once and forward it however they already talk to their visitor, the guard types it in and gets a clear admit-or-refuse with the house name, and the code is spent the moment it is accepted. It also keeps working when the network does not. The guard's phone holds a local copy of the estate's live codes, so a signal outage never becomes a gate outage.",
     features: [
       "Single-use visitor codes that expire after six hours",
       "Verification works offline at the gate, then syncs",
-      "Nothing for the visitor to install — no app, no account",
+      "Nothing for the visitor to install: no app, no account",
       "Searchable trail of every entry and every refusal",
       "Separate views for residents, guards, managers and operators",
       "Live codes visible only to the resident who created them",
@@ -136,7 +136,7 @@ export const products: Product[] = [
     category: "Telecoms & connectivity",
     tagline: "Verify anything. Instantly.",
     blurb:
-      "Telegram, Tinder and Google all reject VoIP numbers, because cheap unlimited numbers are how fake accounts get made. Get Any Number sidesteps that by using the real thing: every number comes from a physical SIM on a mobile carrier, so lookup databases read it as an ordinary mobile line and it clears the same checks. Pick a service and a country, get a number in seconds, read the code in the dashboard — and pay only if a code actually arrives. Long-term rentals cover accounts you sign into repeatedly, and data-only eSIMs cover the trip.",
+      "Telegram, Tinder and Google all reject VoIP numbers, because cheap unlimited numbers are how fake accounts get made. Get Any Number sidesteps that by using the real thing: every number comes from a physical SIM on a mobile carrier, so lookup databases read it as an ordinary mobile line and it clears the same checks. Pick a service and a country, get a number in seconds, read the code in the dashboard, and pay only if a code actually arrives. Long-term rentals cover accounts you sign into repeatedly, and data-only eSIMs cover the trip.",
     features: [
       "Real SIM numbers, not VoIP ranges",
       "1,300+ services across 150+ countries",
@@ -156,7 +156,7 @@ export const products: Product[] = [
     category: "Invoicing & payments",
     tagline: "The admin side of freelancing, handled.",
     blurb:
-      "Freelancers lose hours and money to their own back office — chasing an invoice, getting an agreement signed, remembering what actually came in, then reconstructing the year at tax time. Paidly puts invoicing, contracts and earnings in one place. Send a professional invoice with a Pay Now button in about a minute, get a service agreement e-signed in minutes, and have every payment tracked the moment it lands — then export the whole year as PDF or CSV.",
+      "Freelancers lose hours and money to their own back office: chasing an invoice, getting an agreement signed, remembering what actually came in, then reconstructing the year at tax time. Paidly puts invoicing, contracts and earnings in one place. Send a professional invoice with a Pay Now button in about a minute, get a service agreement e-signed in minutes, and have every payment tracked the moment it lands, then export the whole year as PDF or CSV.",
     features: [
       "Professional invoices with a Pay Now button",
       "Service agreements signed with built-in e-signatures",
@@ -197,7 +197,7 @@ export const services: Service[] = [
     title: "Web Design & Development",
     short: "Sites and web apps that load fast and convert.",
     blurb:
-      "From marketing sites to complex web applications, we handle design, build, hosting and domain registration end to end — so you have one team accountable for the whole thing.",
+      "From marketing sites to complex web applications, we handle design, build, hosting and domain registration end to end, so you have one team accountable for the whole thing.",
     deliverables: [
       "Website and landing page design",
       "Web application development",
@@ -210,7 +210,7 @@ export const services: Service[] = [
     title: "Mobile Applications",
     short: "iOS and Android products, from idea to the store.",
     blurb:
-      "We design, develop, deploy and maintain mobile applications — including store submission, release management and the update cycle that keeps them healthy after launch.",
+      "We design, develop, deploy and maintain mobile applications, including store submission, release management and the update cycle that keeps them healthy after launch.",
     deliverables: [
       "iOS and Android app development",
       "Cross-platform builds",
@@ -223,7 +223,7 @@ export const services: Service[] = [
     title: "ICT Consultancy & Advisory",
     short: "Straight answers before you spend the budget.",
     blurb:
-      "Technology decisions are expensive to reverse. We audit what you have, map what you need, and give you a costed plan you can act on — with or without us.",
+      "Technology decisions are expensive to reverse. We audit what you have, map what you need, and give you a costed plan you can act on, with or without us.",
     deliverables: [
       "Technology audits and assessments",
       "Systems and vendor selection",
@@ -249,7 +249,7 @@ export const services: Service[] = [
     title: "Digital Marketing & Branding",
     short: "Get found, get remembered, get chosen.",
     blurb:
-      "Branding, digital marketing, social media management and online advertising — built on the same measurement discipline we bring to engineering.",
+      "Branding, digital marketing, social media management and online advertising, built on the same measurement discipline we bring to engineering.",
     deliverables: [
       "Brand identity and positioning",
       "Social media management",
@@ -262,7 +262,7 @@ export const services: Service[] = [
     title: "Design & Multimedia",
     short: "Everything your brand needs to look the part.",
     blurb:
-      "Graphics design, multimedia production, animation, video editing and content creation — produced in-house so the visual language stays consistent everywhere.",
+      "Graphics design, multimedia production, animation, video editing and content creation, produced in-house so the visual language stays consistent everywhere.",
     deliverables: [
       "Graphic design and collateral",
       "Motion graphics and animation",
@@ -288,7 +288,7 @@ export const services: Service[] = [
     title: "AI & Emerging Technology",
     short: "Applied AI, not science projects.",
     blurb:
-      "Artificial intelligence, machine learning, blockchain and emerging technology solutions — scoped against a real business outcome, with the cost and the limits stated upfront.",
+      "Artificial intelligence, machine learning, blockchain and emerging technology solutions, scoped against a real business outcome, with the cost and the limits stated upfront.",
     deliverables: [
       "AI assistants and copilots",
       "Machine learning models",
@@ -301,7 +301,7 @@ export const services: Service[] = [
     title: "Procurement & Supplies",
     short: "Hardware and general contracts, handled.",
     blurb:
-      "General contracts, procurement, supplies, importation and exportation — sourcing the equipment and services that sit alongside the systems we build.",
+      "General contracts, procurement, supplies, importation and exportation. We source the equipment and services that sit alongside the systems we build.",
     deliverables: [
       "IT hardware procurement",
       "General contracts and supplies",
@@ -335,7 +335,7 @@ export const process = [
   {
     step: "05",
     title: "Loop",
-    body: "The part most agencies skip. Monitoring, maintenance, iteration on real usage data — the loop that keeps software valuable after go-live.",
+    body: "The part most agencies skip. Monitoring, maintenance, iteration on real usage data. This is the loop that keeps software valuable after go-live.",
   },
 ] as const;
 
@@ -346,7 +346,7 @@ export const differentiators = [
   },
   {
     title: "We ship our own products",
-    body: "MyDomainsHub, MyEstateAccess, Get Any Number and Paidly are ours — built, launched and run by this team. We carry the pager for our own software, which is a different discipline from billing for someone else's.",
+    body: "MyDomainsHub, MyEstateAccess, Get Any Number and Paidly are ours. This team built, launched and runs them. We carry the pager for our own software, which is a different discipline from billing for someone else's.",
   },
   {
     title: "Registered and accountable",

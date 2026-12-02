@@ -63,7 +63,7 @@ export function Nav() {
         <Link
           href="/"
           className="text-base md:absolute md:left-1/2 md:-translate-x-1/2"
-          aria-label={`${"CLOOP"} Universe Tech — home`}
+          aria-label={`${"CLOOP"} Universe Tech home page`}
         >
           <Logo />
         </Link>

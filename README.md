@@ -1,10 +1,10 @@
-# CLOOP UNIVERSE TECH — Company Website
+# CLOOP UNIVERSE TECH Company Website
 
 Marketing site for **CLOOP UNIVERSE TECH LTD** (RC 9771867), a Nigerian
 technology company registered with the Corporate Affairs Commission.
 
 Built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS v4.
-Every route is statically prerendered — no server or database required.
+Every route is statically prerendered. No server or database is required.
 
 ## Running locally
 
@@ -27,10 +27,10 @@ npm run lint    # eslint
 
 | Path | What it holds |
 | --- | --- |
-| `src/lib/site.ts` | **Single source of truth** — company facts, services, process, nav. Edit copy here first. |
+| `src/lib/site.ts` | **Single source of truth**: company facts, services, process, nav. Edit copy here first. |
 | `src/app/layout.tsx` | Fonts, metadata, JSON-LD organisation schema, nav + footer shell |
 | `src/app/page.tsx` | Home |
-| `src/app/products/page.tsx` | Products — Paidly, Get Any Number, MyEstateAccess |
+| `src/app/products/page.tsx` | Products: Paidly, Get Any Number, MyEstateAccess |
 | `src/app/services/page.tsx` | Services |
 | `src/app/about/page.tsx` | About, including the public CAC registration table |
 | `src/app/contact/page.tsx` | Contact page and FAQ |
@@ -47,8 +47,8 @@ the contact form's dropdown.
 
 The `products` array in `src/lib/site.ts` drives both the home page section and
 `/products`. All three entries were written from each product's own live site,
-and each tagline is the product's own. Re-check the countable claims — services
-and countries covered, payment partners — whenever the products change.
+and each tagline is the product's own. Re-check the countable claims (services
+and countries covered, payment partners) whenever the products change.
 
 ### What is deliberately not published
 
@@ -56,7 +56,7 @@ and countries covered, payment partners — whenever the products change.
 address and direct phone line. The street address on the CAC filing is a
 residential address, and the TIN belongs on invoices rather than a public page.
 Procurement teams get the full particulars from the certified CAC extract,
-which the About page tells them to ask for. The RC number stays public — it is
+which the About page tells them to ask for. The RC number stays public. It is
 public by design and is what anyone verifying the company actually checks.
 
 ### Design tokens
@@ -64,10 +64,10 @@ public by design and is what anyone verifying the company actually checks.
 Colours and fonts are declared once in the `@theme` block of
 [`src/app/globals.css`](src/app/globals.css):
 
-- `ink-950 … ink-500` — the deep navy backgrounds
-- `cream-50 … cream-300` — text and light sections
-- `ember-300 … ember-600` — the orange accent
-- `sea-400 / sea-500` — the teal secondary accent
+- `ink-950 … ink-500`: the deep navy backgrounds
+- `cream-50 … cream-300`: text and light sections
+- `ember-300 … ember-600`: the orange accent
+- `sea-400 / sea-500`: the teal secondary accent
 
 Change a value there and it updates everywhere.
 
@@ -78,7 +78,7 @@ and hands it to the visitor's mail client. That keeps the site backendless and
 means no third party processes enquiry data.
 
 To switch to a hosted endpoint (Formspree, Resend, your own API route), replace
-the body of `handleSubmit` with a `fetch()` to that endpoint — the markup and
+the body of `handleSubmit` with a `fetch()` to that endpoint. The markup and
 the success state can stay as they are.
 
 ## Before going live

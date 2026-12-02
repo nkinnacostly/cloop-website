@@ -6,8 +6,8 @@ import { company, services } from "@/lib/site";
 
 const budgets = [
   "Under ₦500,000",
-  "₦500,000 – ₦2,000,000",
-  "₦2,000,000 – ₦10,000,000",
+  "₦500,000 to ₦2,000,000",
+  "₦2,000,000 to ₦10,000,000",
   "Above ₦10,000,000",
   "Not sure yet",
 ];
@@ -20,7 +20,7 @@ const labelClass =
 
 /**
  * Composes the enquiry into a pre-filled email and hands it to the visitor's
- * mail client — no backend, no third-party data processor.
+ * mail client. There is no backend and no third-party data processor.
  *
  * To switch to a hosted form service or your own API route later, replace the
  * body of `handleSubmit` with a fetch() to that endpoint; the markup and the
@@ -34,14 +34,14 @@ export function ContactForm() {
     const data = new FormData(event.currentTarget);
     const get = (key: string) => String(data.get(key) ?? "").trim();
 
-    const subject = `New enquiry — ${get("service") || "General"} — ${get("name")}`;
+    const subject = `New enquiry: ${get("service") || "General"}, from ${get("name")}`;
     const body = [
       `Name: ${get("name")}`,
-      `Company: ${get("company") || "—"}`,
+      `Company: ${get("company") || "Not given"}`,
       `Email: ${get("email")}`,
-      `Phone: ${get("phone") || "—"}`,
-      `Service: ${get("service") || "—"}`,
-      `Budget: ${get("budget") || "—"}`,
+      `Phone: ${get("phone") || "Not given"}`,
+      `Service: ${get("service") || "Not given"}`,
+      `Budget: ${get("budget") || "Not given"}`,
       "",
       "Project details:",
       get("message"),

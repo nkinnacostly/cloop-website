@@ -82,7 +82,7 @@ export default function AboutPage() {
                 <p>
                   We put that to the test on our own products. MyDomainsHub,
                   MyEstateAccess, Get Any Number and Paidly were designed,
-                  built, launched and are operated by this team — so the
+                  built, launched and are operated by this team, so the
                   support load, the uptime and the cost of every shortcut land
                   on us. It is a useful discipline, and it is why we are careful
                   about what we recommend to clients.
@@ -135,7 +135,7 @@ export default function AboutPage() {
             <p className="mt-5 max-w-sm text-pretty leading-relaxed text-cream-100/60">
               Our registration particulars as filed with the Corporate Affairs
               Commission. For procurement and vendor onboarding we provide the
-              certified CAC extract, which carries the full particulars —
+              certified CAC extract, which carries the full particulars,
               including tax identification and registered office.
             </p>
             <Badge className="mt-7">
@@ -207,7 +207,7 @@ export default function AboutPage() {
           <Reveal>
             <Eyebrow>Capability</Eyebrow>
             <h2 className="max-w-2xl text-balance font-display text-[clamp(1.9rem,4vw,2.8rem)] leading-[1.05] tracking-[-0.015em] text-cream-50">
-              What we are registered — and equipped — to do.
+              What we are registered and equipped to do.
             </h2>
           </Reveal>
           <ul className="mt-10 flex flex-wrap gap-2.5">

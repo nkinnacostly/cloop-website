@@ -2,7 +2,7 @@ import { company } from "@/lib/site";
 
 /**
  * The CLOOP mark: an open ring closing on itself, with the travelling
- * node at the seam — the "loop" the company is named for.
+ * node at the seam. That is the "loop" the company is named for.
  */
 export function LogoMark({ className = "h-7 w-7" }: { className?: string }) {
   return (

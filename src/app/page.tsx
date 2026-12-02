@@ -65,7 +65,7 @@ export default function Home() {
                 <p className="mt-7 max-w-xl text-pretty text-[1.02rem] leading-relaxed text-cream-100/65">
                   {company.legalName} builds the software, websites, mobile
                   apps, cloud infrastructure and AI systems that Nigerian
-                  businesses run on — designed, shipped and maintained by one
+                  businesses run on, designed, shipped and maintained by one
                   accountable team.
                 </p>
               </Reveal>
@@ -142,7 +142,7 @@ export default function Home() {
               </h2>
               <p className="mt-5 max-w-xl text-pretty leading-relaxed text-cream-100/60">
                 The quickest way to judge a technology partner is to look at
-                what they have shipped for themselves. These are ours — real
+                what they have shipped for themselves. These are ours: real
                 products, not case studies.
               </p>
             </Reveal>
@@ -214,7 +214,7 @@ export default function Home() {
               </h2>
               <p className="mt-5 max-w-xl text-pretty leading-relaxed text-cream-100/60">
                 Most companies stitch together a developer, a designer, a
-                marketer and an IT vendor — then spend their week translating
+                marketer and an IT vendor, then spend their week translating
                 between them. We do the whole stack, so the pieces are built to
                 fit from day one.
               </p>
@@ -266,7 +266,7 @@ export default function Home() {
               </h3>
               <p className="max-w-md text-sm leading-relaxed text-cream-100/55">
                 Describe the problem in plain language and we will tell you what
-                it maps to — and what it should cost.
+                it maps to and what it should cost.
               </p>
               <div className="pt-2">
                 <ButtonLink href="/contact" variant="ember" className="py-2.5!">
@@ -287,7 +287,7 @@ export default function Home() {
             A loop, not a handover.
           </h2>
           <p className="mt-5 max-w-xl text-pretty leading-relaxed text-ink-800/70">
-            Software is not finished when it launches — that is when it starts
+            Software is not finished when it launches. That is when it starts
             earning. Our process is built to keep improving the thing after it
             is live.
           </p>
@@ -388,7 +388,7 @@ export default function Home() {
           </h2>
           <p className="mx-auto mt-6 max-w-lg text-pretty leading-relaxed text-cream-100/60">
             A 30-minute call, no charge and no obligation. You leave with a
-            clear view of scope, timeline and cost — even if you build it with
+            clear view of scope, timeline and cost, even if you build it with
             someone else.
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">

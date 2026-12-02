@@ -22,8 +22,8 @@ const sans = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${company.name} — Software, Cloud & AI Company in Lagos, Nigeria`,
-    template: `%s — ${company.name}`,
+    default: `${company.name} | Software, Cloud & AI Company in Lagos, Nigeria`,
+    template: `%s | ${company.name}`,
   },
   description:
     "CLOOP UNIVERSE TECH LTD builds software, websites, mobile apps, cloud infrastructure, automation and AI systems for businesses in Nigeria and beyond. CAC registered, RC 9771867.",
@@ -42,15 +42,15 @@ export const metadata: Metadata = {
     locale: "en_NG",
     url: siteUrl,
     siteName: company.name,
-    title: `${company.name} — ${company.tagline}`,
+    title: `${company.name} | ${company.tagline}`,
     description:
-      "Software, web and mobile development, cloud, automation and AI — built by one accountable team in Lagos, Nigeria.",
+      "Software, web and mobile development, cloud, automation and AI, built by one accountable team in Lagos, Nigeria.",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${company.name} — ${company.tagline}`,
+    title: `${company.name} | ${company.tagline}`,
     description:
-      "Software, web and mobile development, cloud, automation and AI — built by one accountable team in Lagos, Nigeria.",
+      "Software, web and mobile development, cloud, automation and AI, built by one accountable team in Lagos, Nigeria.",
   },
   robots: { index: true, follow: true },
 };

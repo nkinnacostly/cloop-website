@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand palette — deep ink navy, warm cream, ember accent */
+  /* Brand palette: deep ink navy, warm cream, ember accent */
   --color-ink-950: #05161f;
   --color-ink-900: #071e2e;
   --color-ink-800: #0a2a3f;
